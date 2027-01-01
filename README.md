@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+# Posture & Eye-Reset Coach
+
+A camera-free web application designed to help students, developers, and remote workers build healthier screen habits through focus timers, ergonomic checklists, comfort check-ins, and progress tracking.
+
+## Why I Built This
+
+Spending long hours studying and working on a laptop makes it easy to forget regular breaks. I wanted to create a simple and privacy-friendly application that encourages healthier screen habits without requiring webcam access or wearable devices.
+
+## Features
+
+- **Focus Timer:** Organise work sessions and scheduled breaks.
+- **Eye Reset Reminders:** Encourage regular screen breaks.
+- **Ergonomics Checklist:** Review desk setup and posture habits.
+- **Comfort Check-ins:** Record personal comfort levels.
+- **Progress Tracking:** Monitor completed sessions and breaks.
+- **AI Suggestions:** Explore personalised break routines based on session history.
+
+## Tech Stack
+
+- **Frontend:** Next.js, React, TypeScript
+- **Styling:** Tailwind CSS
+- **AI:** Gemini API (planned integration)
 
 ## Getting Started
 
-First, run the development server:
+First, clone the repository and navigate to the project folder.
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+You can start editing the application by modifying files inside the `app` folder.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project Status
 
-## Learn More
+The initial frontend structure is developed, including the Home, About, Dashboard, and Login pages with reusable components.
 
-To learn more about Next.js, take a look at the following resources:
+Further functionality and integrations are part of the ongoing development.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Note
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This application is intended to encourage general wellness and healthier screen habits. It does not provide medical advice.
